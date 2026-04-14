@@ -7,6 +7,10 @@ metadata:
 spec:
   accessModes:
     - ReadWriteOnce
+  # Static provisioning (no StorageClass in the cluster).
+  # Matches a pre-created PV named `openclaw-pv` with StorageClass `manual`.
+  storageClassName: manual
+  volumeName: openclaw-pv
   resources:
     requests:
       storage: 10Gi
